@@ -163,6 +163,6 @@ nada" cuando en realidad nunca reinició.
 
 ---
 
-*Call of Duty Warzone · Actualizado 2026-12-01 · Compartido bajo licencia MIT*
+*Call of Duty Warzone · Actualizado 2026-12-02 · Compartido bajo licencia MIT*
 
-<!-- updated 2026-12-01 -->
+<!-- updated 2026-12-02 -->
